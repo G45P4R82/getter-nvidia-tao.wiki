@@ -7,12 +7,12 @@
 | Campo | Resultado |
 | --- | --- |
 | Status da orquestração | Capturado |
-| Status do pipeline TAO | **PASSED** |
-| Jobs identificados | 2 |
+| Status do pipeline TAO | **INCOMPLETE** |
+| Jobs identificados | 1 |
 | Chamadas MCP | 11 |
 | Erros MCP | 0 |
 | Tempo observado | 0.0s |
-| Data de geração | 2026-10-02T04:48:17.839523+00:00 |
+| Data de geração | 2026-10-02T04:49:24.383623+00:00 |
 
 ## Duração do pipeline
 
@@ -40,7 +40,6 @@
 
 | Ação | Job ID | Status | Duração | Arquitetura |
 | --- | --- | --- | --- | --- |
-| `unknown` | `7b242a10-b98c-45ff-ba3e-74b5e3e16c54` | **pull_complete** | 0.0s | Não disponível |
 | `train` | `154fd4ad-4f52-4e89-84df-0508581ae763` | **Started** | 0.0s | classification_pyt |
 
 ## Dataset e configuração
